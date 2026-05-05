@@ -1705,3 +1705,4 @@ response = client.models.generate_content(
     ),
 )
 ```
+
